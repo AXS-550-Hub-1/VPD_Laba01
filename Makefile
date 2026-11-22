@@ -79,3 +79,4 @@ clean:
 	rm -f rust/main rust/main.exe
 	rm -rf type_script/compiled
 	rm -rf csharp/main/bin
+	rm -f rust/main.pdb
