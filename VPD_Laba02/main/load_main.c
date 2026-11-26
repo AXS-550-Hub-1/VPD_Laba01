@@ -4,10 +4,10 @@
 #include "timer.h"
 
 // Количество элементов массива
-#define ARRAY_SIZE 1000000u
+#define ARRAY_SIZE 1'000'000u
 
 // Количество операций на каждой стадии
-#define WORK_ITEMS UINT64_C(900000000)
+#define WORK_ITEMS UINT64_C(900'000'000)
 
 // Состояния программы
 enum LabStage{
