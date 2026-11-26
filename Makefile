@@ -79,3 +79,4 @@ clean:
 	rm -f rust/main rust/main.exe
 	rm -rf type_script/compiled
 	rm -f rust/main.pdb
+	rm -f VPD_Laba02/*.exe
