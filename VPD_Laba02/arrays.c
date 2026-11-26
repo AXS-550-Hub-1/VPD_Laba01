@@ -48,6 +48,6 @@ int main(){
     return 0;
 }
 
-//gcc VPD_Laba02/arrays.c -o VPD_Laba02/arrays.exe && ./VPD_Laba02/arrays.exe
+//gcc -Wall -Wextra -Wpedantic VPD_Laba02/arrays.c -o VPD_Laba02/arrays.exe && ./VPD_Laba02/arrays.exe
 //gcc -Wall -Wextra -Wpedantic -O0 VPD_Laba02/arrays.c -o VPD_Laba02/arrays_O0.exe && ./VPD_Laba02/arrays_O0.exe
 //gcc -Wall -Wextra -Wpedantic -O2 VPD_Laba02/arrays.c -o VPD_Laba02/arrays_O2.exe && ./VPD_Laba02/arrays_O2.exe
