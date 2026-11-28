@@ -2,9 +2,9 @@
 #include <windows.h>
 #include "timer.h"
 
-time_t wall_time;
-clock_t cpu_time;
-double hi_time;
+static time_t wall_time;
+static clock_t cpu_time;
+static double hi_time;
 
 
 void timer_start(){
